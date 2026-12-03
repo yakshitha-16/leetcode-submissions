@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/yakshitha-16/leetcode-submissions/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/yakshitha-16/leetcode-submissions/tree/master/0050-powx-n) |
 | [0189-rotate-array](https://github.com/yakshitha-16/leetcode-submissions/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/yakshitha-16/leetcode-submissions/tree/master/0268-missing-number) |
@@ -191,11 +192,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/yakshitha-16/leetcode-submissions/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/yakshitha-16/leetcode-submissions/tree/master/0050-powx-n) |
 | [0234-palindrome-linked-list](https://github.com/yakshitha-16/leetcode-submissions/tree/master/0234-palindrome-linked-list) |
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/yakshitha-16/leetcode-submissions/tree/master/0002-add-two-numbers) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/yakshitha-16/leetcode-submissions/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0141-linked-list-cycle](https://github.com/yakshitha-16/leetcode-submissions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/yakshitha-16/leetcode-submissions/tree/master/0142-linked-list-cycle-ii) |
