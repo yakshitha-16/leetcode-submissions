@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/yakshitha-16/leetcode-submissions/tree/master/0344-reverse-string) |
 | [0876-middle-of-the-linked-list](https://github.com/yakshitha-16/leetcode-submissions/tree/master/0876-middle-of-the-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/yakshitha-16/leetcode-submissions/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
+| [3884-first-matching-character-from-both-ends](https://github.com/yakshitha-16/leetcode-submissions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Database
 |  |
 | ------- |
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/yakshitha-16/leetcode-submissions/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/yakshitha-16/leetcode-submissions/tree/master/0344-reverse-string) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/yakshitha-16/leetcode-submissions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [3884-first-matching-character-from-both-ends](https://github.com/yakshitha-16/leetcode-submissions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Divide and Conquer
 |  |
 | ------- |
