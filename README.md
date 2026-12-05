@@ -90,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/yakshitha-16/leetcode-submissions/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/yakshitha-16/leetcode-submissions/tree/master/0344-reverse-string) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/yakshitha-16/leetcode-submissions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/yakshitha-16/leetcode-submissions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/yakshitha-16/leetcode-submissions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Divide and Conquer
 |  |
@@ -143,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/yakshitha-16/leetcode-submissions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/yakshitha-16/leetcode-submissions/tree/master/0145-binary-tree-postorder-traversal) |
 | [0234-palindrome-linked-list](https://github.com/yakshitha-16/leetcode-submissions/tree/master/0234-palindrome-linked-list) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/yakshitha-16/leetcode-submissions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Tree
 |  |
 | ------- |
@@ -215,6 +217,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3360-stone-removal-game](https://github.com/yakshitha-16/leetcode-submissions/tree/master/3360-stone-removal-game) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/yakshitha-16/leetcode-submissions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
