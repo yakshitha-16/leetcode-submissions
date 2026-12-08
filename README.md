@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/yakshitha-16/leetcode-submissions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/yakshitha-16/leetcode-submissions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/yakshitha-16/leetcode-submissions/tree/master/1752-check-if-array-is-sorted-and-rotated) |
+| [2256-minimum-average-difference](https://github.com/yakshitha-16/leetcode-submissions/tree/master/2256-minimum-average-difference) |
 ## Two Pointers
 |  |
 | ------- |
@@ -127,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/yakshitha-16/leetcode-submissions/tree/master/0238-product-of-array-except-self) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/yakshitha-16/leetcode-submissions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+| [2256-minimum-average-difference](https://github.com/yakshitha-16/leetcode-submissions/tree/master/2256-minimum-average-difference) |
 ## Binary Search
 |  |
 | ------- |
