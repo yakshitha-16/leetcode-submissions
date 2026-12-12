@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/yakshitha-16/leetcode-submissions/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/yakshitha-16/leetcode-submissions/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/yakshitha-16/leetcode-submissions/tree/master/0066-plus-one) |
+| [0069-sqrtx](https://github.com/yakshitha-16/leetcode-submissions/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/yakshitha-16/leetcode-submissions/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/yakshitha-16/leetcode-submissions/tree/master/0268-missing-number) |
 | [0507-perfect-number](https://github.com/yakshitha-16/leetcode-submissions/tree/master/0507-perfect-number) |
@@ -135,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/yakshitha-16/leetcode-submissions/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/yakshitha-16/leetcode-submissions/tree/master/0069-sqrtx) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/yakshitha-16/leetcode-submissions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0268-missing-number](https://github.com/yakshitha-16/leetcode-submissions/tree/master/0268-missing-number) |
 ## Greedy
@@ -247,4 +249,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/yakshitha-16/leetcode-submissions/tree/master/0225-implement-stack-using-queues) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/yakshitha-16/leetcode-submissions/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
