@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/yakshitha-16/leetcode-submissions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/yakshitha-16/leetcode-submissions/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [2256-minimum-average-difference](https://github.com/yakshitha-16/leetcode-submissions/tree/master/2256-minimum-average-difference) |
+| [3842-toggle-light-bulbs](https://github.com/yakshitha-16/leetcode-submissions/tree/master/3842-toggle-light-bulbs) |
 ## Two Pointers
 |  |
 | ------- |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/yakshitha-16/leetcode-submissions/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/yakshitha-16/leetcode-submissions/tree/master/0347-top-k-frequent-elements) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/yakshitha-16/leetcode-submissions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/yakshitha-16/leetcode-submissions/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
 | ------- |
@@ -92,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/yakshitha-16/leetcode-submissions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [3536-maximum-product-of-two-digits](https://github.com/yakshitha-16/leetcode-submissions/tree/master/3536-maximum-product-of-two-digits) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/yakshitha-16/leetcode-submissions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/yakshitha-16/leetcode-submissions/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -254,6 +257,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [3360-stone-removal-game](https://github.com/yakshitha-16/leetcode-submissions/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/yakshitha-16/leetcode-submissions/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3842-toggle-light-bulbs](https://github.com/yakshitha-16/leetcode-submissions/tree/master/3842-toggle-light-bulbs) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
